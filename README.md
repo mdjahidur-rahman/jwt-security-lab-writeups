@@ -48,6 +48,8 @@ one part of that rule.
 
 ## Files
 
+- `jwt-introduction.md` — start here: what a JWT is, the three parts, how
+  the stamp works, and the one rule behind all 9 attacks
 - `challenge-01-alg-none.md`
 - `challenge-02-key-confusion.md`
 - `challenge-03-weak-secret.md`
