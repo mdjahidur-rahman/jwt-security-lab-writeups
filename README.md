@@ -1,6 +1,7 @@
 # JWT Security Lab — Write-ups
 
 Simple write-ups for the 9 JWT challenges in the CorpPortal lab.
+New to JWT? Start here: [JWT Introduction](jwt-introduction.md) — it explains what a JWT is, the three parts, and how the signature works.
 
 ## Lab platform
 
